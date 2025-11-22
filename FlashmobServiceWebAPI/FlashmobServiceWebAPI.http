@@ -1,0 +1,6 @@
+@FlashmobServiceWebAPI_HostAddress = http://localhost:5136
+
+GET {{FlashmobServiceWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

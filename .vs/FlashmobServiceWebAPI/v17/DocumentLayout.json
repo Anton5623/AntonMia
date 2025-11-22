@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\validators\\categoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\validators\\categoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\validators\\flashmobvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\validators\\flashmobvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\validators\\flashmobservicewebapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\validators\\flashmobservicewebapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\flashmobservicewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\flashmobservicewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\controllers\\flashmobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\controllers\\flashmobscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\models\\flashmob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\models\\flashmob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|c:\\users\\\u0430\u043D\u0442\u043E\u043D\\source\\repos\\flashmobservicewebapi\\flashmobservicewebapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D9BF3D-D159-478A-A45B-6B1498246802}|FlashmobServiceWebAPI\\FlashmobServiceWebAPI.csproj|solutionrelative:flashmobservicewebapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlashmobServiceWebAPI.http",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI.http",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\FlashmobServiceWebAPI.http",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI.http",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\FlashmobServiceWebAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-18T13:41:48.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:39:49.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\CategoryValidator.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Validators\\CategoryValidator.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\CategoryValidator.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Validators\\CategoryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:38:14.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FlashmobServiceWebAPI.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\FlashmobServiceWebAPI.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Validators\\FlashmobServiceWebAPI.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\FlashmobServiceWebAPI.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Validators\\FlashmobServiceWebAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:37:39.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\Category.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:33:31.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Data\\DataContext.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:31:34.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FlashmobsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Controllers\\FlashmobsController.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Controllers\\FlashmobsController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Controllers\\FlashmobsController.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Controllers\\FlashmobsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:30:16.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Program.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:27:57.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlashmobValidator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\FlashmobValidator.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Validators\\FlashmobValidator.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Validators\\FlashmobValidator.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Validators\\FlashmobValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:26:44.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\User.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:20:57.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Flashmob.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\Flashmob.cs",
+              "RelativeDocumentMoniker": "FlashmobServiceWebAPI\\Models\\Flashmob.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043D\u0442\u043E\u043D\\source\\repos\\FlashmobServiceWebAPI\\FlashmobServiceWebAPI\\Models\\Flashmob.cs",
+              "RelativeToolTip": "FlashmobServiceWebAPI\\Models\\Flashmob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:20:27.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
